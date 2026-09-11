@@ -1,5 +1,9 @@
 <div align="center">
 
+<img src="./assets/balochdev-banner.png" alt="BalochDev — Custom Software, AI Solutions, Web & Mobile Apps" width="100%" />
+
+<br /><br />
+
 # BalochDev
 
 **AI software studio building intelligent products and web applications.**
@@ -32,6 +36,15 @@ Visit our agency website for custom development, consulting, and product design:
 | **Mobile** | Flutter quiz apps, cross-platform learning tools |
 | **Developer Tools** | Chrome extensions, API templates, automation scripts |
 | **AI Products** | Language AI, intelligent assistants, creative platforms |
+
+---
+
+## Our AI Products
+
+| Product | Description | Link |
+|---------|-------------|------|
+| **Balochi AI Model** | Large Language Model · Multilingual · Balochi Focus | [balochdev.com](https://www.balochdev.com) |
+| **SUROZ AI** | AI Music Generator · Create · Compose · Listen | [surozai.com](https://www.surozai.com) |
 
 ---
 
