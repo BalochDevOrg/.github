@@ -22,7 +22,11 @@
 
 **BalochDev** is a software engineering team focused on modern web apps, mobile products, AI integrations, and business automation. We publish open starter templates so founders, students, and agencies can launch faster with React, Next.js, Firebase, MongoDB, and Flutter.
 
-Visit our agency website for custom development, consulting, and product design: **[balochdev.com](https://www.balochdev.com)**
+We build custom software for clients worldwide and develop multilingual products with a focus on Balochi. This organization hosts our public starter templates, sample apps, and tools for developers.
+
+[Visit BalochDev](https://balochdev.com/) · [Explore our portfolio](https://balochdev.com/portfolio/) · [Browse our products](https://balochdev.com/apps/)
+
+[Bezan AI](https://www.bezanai.com/) · [Suroz AI](https://surozai.com/) · [FindUs](https://findus.com.pk/) · [Darman on Google Play](https://play.google.com/store/apps/details?id=com.user.darman)
 
 ---
 
