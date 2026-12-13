@@ -18,6 +18,16 @@
 
 ---
 
+## Bezan AI is live
+
+<a href="https://www.bezanai.com/"><img src="https://res.cloudinary.com/durazkwc0/image/upload/v1797203000/balochdev/blog/krgrfbp8i73fumea4rjp.jpg" width="220" alt="Bezan AI launch poster with the words AI built for Balochi and Now live" /></a>
+
+Bezan AI is a multilingual workspace built by BalochDev with Balochi speakers in mind. Start a conversation in Balochi, create an image, or work with a file.
+
+[Try Bezan AI](https://www.bezanai.com/) · [Read the BalochDev case study](https://balochdev.com/projects/bezan-ai/)
+
+---
+
 ## About Baloch Dev Team
 
 **BalochDev** is a software engineering team focused on modern web apps, mobile products, AI integrations, and business automation. We publish open starter templates so founders, students, and agencies can launch faster with React, Next.js, Firebase, MongoDB, and Flutter.
