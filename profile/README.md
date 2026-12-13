@@ -26,8 +26,6 @@ We build custom software for clients worldwide and develop multilingual products
 
 [Visit BalochDev](https://balochdev.com/) · [Explore our portfolio](https://balochdev.com/portfolio/) · [Browse our products](https://balochdev.com/apps/)
 
-[Bezan AI](https://www.bezanai.com/) · [Suroz AI](https://surozai.com/) · [FindUs](https://findus.com.pk/) · [Darman on Google Play](https://play.google.com/store/apps/details?id=com.user.darman)
-
 ---
 
 ## What We Build
@@ -43,12 +41,22 @@ We build custom software for clients worldwide and develop multilingual products
 
 ---
 
-## Our AI Products
+## Products
 
-| Product | Description | Link |
-|---------|-------------|------|
-| **Balochi AI Model** | Large Language Model · Multilingual · Balochi Focus | [balochdev.com](https://www.balochdev.com) |
-| **SUROZ AI** | AI Music Generator · Create · Compose · Listen | [surozai.com](https://www.surozai.com) |
+| Product | What you can do |
+| --- | --- |
+| [Bezan AI](https://www.bezanai.com/) | Chat, write and translate in Balochi, work with files and create images. |
+| [Suroz AI](https://surozai.com/) | Explore Balochi music creation. [View the frontend prototype](https://github.com/BalochDevOrg/SorozAI). |
+| [FindUs](https://findus.com.pk/) | Find local technicians and services. |
+| [Darman](https://play.google.com/store/apps/details?id=com.user.darman) | Find a doctor and access healthcare services. |
+
+## More public projects
+
+- **AI and productivity** — [Nova for Windows](https://github.com/BalochDevOrg/nova)
+- **Stores** — [Doch](https://github.com/BalochDevOrg/Doch-store) · [Aurelia Watch Store](https://github.com/BalochDevOrg/aurelia_watch_store)
+- **Business tools** — [Dubai Investment Dashboard](https://github.com/BalochDevOrg/dubai-investment-dashboard-react-firebase) · [Rimdan DMS](https://github.com/BalochDevOrg/rimdan-dms)
+- **Websites** — [BalochDev](https://github.com/BalochDevOrg/baloch-dev) · [Gazonmaster](https://github.com/BalochDevOrg/gazonmaster.ru)
+- **Education** — [Police Academy Quiz](https://github.com/BalochDevOrg/police-academy-qiuz)
 
 ---
 
