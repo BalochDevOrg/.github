@@ -24,6 +24,8 @@
 
 Bezan AI is a multilingual workspace built by BalochDev with Balochi speakers in mind. Start a conversation in Balochi, create an image, or work with a file.
 
+For everyday file work, explore our [PDF and document tools](https://www.bezanai.com/pdf-tools) or [image tools](https://www.bezanai.com/image-tools). Each tool has a step-by-step guide in English, Arabic, Persian and Urdu.
+
 [Try Bezan AI](https://www.bezanai.com/) · [Read the BalochDev case study](https://balochdev.com/projects/bezan-ai/)
 
 ---
